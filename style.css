@@ -1,0 +1,339 @@
+/* ---------------------------------------------------- */
+/* 1. 全局设置和基本排版 */
+/* ---------------------------------------------------- */
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+h1, h2, h3, h4 {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+h2 {
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    text-transform: uppercase;
+    font-size: 1.8em;
+}
+
+h4 {
+    color: #34495e;
+    font-size: 1.2em;
+    margin-top: 20px;
+    border-left: 4px solid #3498db;
+    padding-left: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 1em;
+}
+
+ul {
+    list-style: disc;
+    margin-left: 20px;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 8px;
+    font-size: 0.95em;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+/* ---------------------------------------------------- */
+/* 2. 头部和联系信息样式 */
+/* ---------------------------------------------------- */
+
+.hero-section {
+    background-color: #34495e;
+    color: #ecf0f1;
+    padding: 40px 0;
+    text-align: center;
+    width: 100%;
+    border-bottom: 5px solid #3498db;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero-section h1 {
+    font-size: 3em;
+    margin-bottom: 5px;
+    color: #ecf0f1;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #bdc3c7;
+}
+
+.contact-info a {
+    color: #ecf0f1;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.contact-info a:hover {
+    color: #3498db;
+    text-decoration: underline;
+}
+
+.avatar-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #3498db;
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+/* ---------------------------------------------------- */
+/* 3. 教育背景 (Timeline) 样式 */
+/* ---------------------------------------------------- */
+
+.timeline-item {
+    padding: 15px 0;
+    border-left: 2px solid #bdc3c7;
+    padding-left: 20px;
+    position: relative;
+}
+
+.timeline-item:last-child {
+    border-left: none;
+}
+
+.timeline-item .time {
+    font-weight: bold;
+    color: #3498db;
+    font-size: 0.9em;
+    position: absolute;
+    left: -100px; /* 时间轴往左移 */
+    width: 80px;
+    text-align: right;
+}
+
+.timeline-item h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.timeline-item p {
+    margin: 0;
+    color: #7f8c8d;
+}
+
+/* ---------------------------------------------------- */
+/* 4. 工作经验和项目样式 */
+/* ---------------------------------------------------- */
+
+.job-entry {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.job-header h3 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.company-time {
+    font-style: italic;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+.key-steps h5 {
+    color: #3498db;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.selection-analysis {
+    padding: 15px;
+    background-color: #e8f4f8;
+    border-left: 5px solid #3498db;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+.selection-analysis h5 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+/* 视频和截图容器 */
+.video-container {
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* 缩小 YOLOv5 视频的最大宽度 */
+.video-container video {
+    max-width: 650px; /* 适中的最大宽度 */
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.video-caption {
+    font-size: 0.85em;
+    color: #7f8c8d;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+/* --- 项目二图片（强制分行）的容器样式 --- */
+.screenshot-wrapper {
+    margin: 20px 0;
+    text-align: center; /* 确保图片在各自的行上居中 */
+}
+
+/* 默认图片样式（如项目二中的两个图）- 尺寸放大到 700px */
+.app-screenshot-single {
+    width: 100%;
+    max-width: 700px; /* 统一最大宽度为 700px */
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+
+/* ** 特殊放大图片样式 (用于 ISEN 实习和研究项目 - 尺寸统一为 700px) ** */
+.app-screenshots-container {
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px 0;
+    /* 注意：此容器保持 Flexbox 是为了居中图片 */
+}
+
+.app-screenshots-container img.app-screenshot-double {
+    /* 统一最大宽度 */
+    max-width: 700px; 
+    width: 100%; 
+    height: auto;
+    border-radius: 8px;
+    margin: 15px 0; 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+/* ---------------------------------------------------- */
+/* 5. 研究活动样式 */
+/* ---------------------------------------------------- */
+
+.research-entry {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px dashed #c0c0c0;
+    border-radius: 8px;
+}
+
+.time-publication {
+    font-style: italic;
+    color: #555;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+}
+
+/* ---------------------------------------------------- */
+/* 6. 脚注样式 */
+/* ---------------------------------------------------- */
+
+footer {
+    background-color: #34495e;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* ---------------------------------------------------- */
+/* 7. 响应式设计 */
+/* ---------------------------------------------------- */
+
+@media (max-width: 768px) {
+    main {
+        width: 95%;
+        padding: 10px;
+    }
+    
+    /* 调整时间轴在小屏幕上的显示 */
+    .timeline-item .time {
+        position: static;
+        text-align: left;
+        margin-bottom: 5px;
+        color: #3498db;
+    }
+    
+    /* 小屏幕下，所有图片的最大宽度保持适中 */
+    .app-screenshot-single,
+    .app-screenshots-container img.app-screenshot-double {
+        width: 100%;
+        max-width: 400px; /* 屏幕较小时保持适中大小 */
+        margin: 10px auto;
+    }
+
+    .video-container video {
+        max-width: 100%;
+    }
+    
+    .job-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .company-time {
+        margin-top: 5px;
+    }
+}

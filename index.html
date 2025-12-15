@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 人工智能专家 - 个人主页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="header-content">
+            <h1>AI 人工智能专家</h1>
+            <p class="subtitle">专注于计算机视觉与深度学习应用</p>
+            
+            <p class="contact-info">
+                <a href="https://www.linkedin.com/in/ziheng-yang-466a77164/" target="_blank">LinkedIn</a>
+            </p>
+            
+            <img src="yang.png" alt="个人头像" class="avatar-image">
+        </div>
+    </header>
+
+    <main>
+        <section class="section education">
+            <h2>🎓 教育背景 / Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">2019.10 – 2023.01</div>
+                    <h3>计算机视觉方向博士</h3>
+                    <p>法国里尔大学</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">2017.09 – 2020.05</div>
+                    <h3>物联网 (IoT) 工程</h3>
+                    <p>法国Junia ISEN Lille</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">2014 – 2017</div>
+                    <h3>电子信息工程</h3>
+                    <p>杭州电子科技大学</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section professional-experience">
+            <h2>💼 工作经验 / Professional Experiences</h2>
+            
+            <div class="job-entry">
+                <div class="job-header">
+                    <h3>AI 人工智能专家</h3>
+                    <span class="company-time">Nexess | 2023.04 - 2025.10</span>
+                </div>
+                
+                <h4>项目一：基于 YOLOv5 的智能工具柜摄像头识别系统</h4>
+                <div class="video-container">
+                    <video controls muted autoplay loop>
+                        <source src="./yolo2.mp4" type="video/mp4">
+                        您的浏览器不支持此视频演示。
+                    </video>
+                </div>
+                <p class="video-caption">（说明：系统实际运行的演示视频，展示了工具的实时检测与识别过程。）</p>
+                
+                <div class="key-steps">
+                    <h5>项目实施关键步骤 (Key Steps):</h5>
+                    <ul>
+                        <li>数据采集 (Data acquisition)</li>
+                        <li>图像标注 (位置 + 参考) (Image annotation (location + reference))</li>
+                        <li>
+                            设备准备和环境设置 (Equipment preparation and environment setup)
+                            <p style="font-size: 0.9em; margin-top: 5px; color: #aaa;">
+                                <span style="color: #ff5757; font-weight: bold;">[技术栈]:</span> 基于 Anaconda 环境、Python 和 PyTorch 实现。
+                                <span style="color: #ff5757; font-weight: bold;">[硬件]:</span> 采用 16GB GPU 进行模型训练和推理加速。
+                            </p>
+                        </li>
+                        <li>工具识别实验 (Experimentation on tool recognition)</li>
+                    </ul>
+                </div>
+
+                <div class="selection-analysis">
+                    <h5>💡 模型技术选型分析：YOLOv5</h5>
+                    <p>
+                        本项目最终采用 YOLOv5 作为核心识别模型，而非较新的高版本 YOLO 模型，主要基于以下考虑：
+                    </p>
+                    <ul>
+                        <li>实时性能与需求匹配：YOLOv5 在保证高准确率的前提下，其推理速度已完全满足工具柜实时识别的需求，无需追求其他版本带来的轻微速度提升。</li>
+                        <li>轻量级部署与稳定性：YOLOv5 基于 PyTorch 框架，我们通过将训练好的模型高效地转换为 TorchScript 格式，实现了在 Android 平台上的快速、简单部署和推理，保证了系统的稳定性和便捷性。</li>
+                        <li>硬件兼容性（未来考量）：考虑到未来在工具柜中部署到嵌入式设备或低功耗工业 PC 的硬件限制，YOLOv5 提供了优异的性能功耗比，有助于确保未来系统在有限资源下稳定运行。</li>
+                    </ul>
+                </div>
+
+                <h4>项目二：基于人工智能的智能工具柜辅助应用</h4>
+                <p>
+                    该 Android 辅助应用旨在解决大规模工具图像数据集中标记效率低下、依赖专业经验的问题。通过独立开发的移动应用和卷积神经网络模型，实现了工具图像的快速识别。
+                </p>
+                <div class="key-steps">
+                    <h5>项目难点与技术解决 (Challenges & Solutions):</h5>
+                    <ul>
+                        <li>
+                            <strong>核心挑战：：</strong> 收集用于训练的标记数据难度高。主要数据源为企业内部数据和客户贴标签工具图像。
+                            <p style="font-size: 0.9em; margin-top: 5px; color: #aaa;">
+                                <span style="color: #ff5757; font-weight: bold;">[解决方案]:</span> 尝试使用图像生成方法进行数据增强，包括：基于参考图像和文字提示的在线多模态方法，以及 Stable Diffusion 等模型。
+                            </p>
+                        </li>
+                    </ul>
+                </div>
+                
+                <ul>
+                    <li>
+                        <strong>辅助贴标签指导：</strong> 应用的核心价值在于，在得出工具类别后，能够立即提供相应的辅助贴标签指导（如指导选择 tag 类型、推荐标签位置等），而非完全自动化标记。
+                    </li>
+                    <li>
+                        <strong>降低标记门槛与提升效率：：</strong> 这项指导功能使没有标记工具使用经验的非专业人员也能轻松完成复杂的标记任务，极大地拓宽了数据标记人员的范围，并显著减少了人工查找类别和操作的耗时，预计效率提升 30% 以上。
+                    </li>
+                </ul>
+                
+                <div class="screenshot-wrapper">
+                    <img src="app1.png" alt="应用截图 1：工具识别界面" class="app-screenshot-single">
+                </div>
+                <div class="screenshot-wrapper">
+                    <img src="app2.png" alt="应用截图 2：标记生成界面" class="app-screenshot-single">
+                </div>
+                
+                <p class="video-caption">（图示：辅助应用界面，展示了工具识别和贴标签指导功能。）</p>
+            </div>
+
+            <div class="job-entry">
+                <div class="job-header">
+                    <h3>数字系统与生命科学部门实习生</h3>
+                    <span class="company-time">Junia ISEN Lille | 2019.03 - 2019.09</span>
+                </div>
+                
+                <h4>项目三：与 CHU Lille 合作的淋巴结切片癌症检测 (图像分类)</h4>
+                <ul>
+                    <li><strong>目标：：</strong> 设计算法对淋巴结切片病理图像进行自动分类，识别图像中是否包含转移性组织或癌症病灶，从而辅助病理医生进行快速、准确的初筛诊断。</li>
+                    <li><strong>技术：</strong> 负责数据预处理和分类模型的架构设计（例如基于 CNN 的模型），以处理高分辨率病理图像，并对整个图像块进行分类判断。</li>
+                </ul>
+                <div class="app-screenshots-container">
+                    <img src="isen1.png" alt="项目三截图：淋巴结切片癌症检测" class="app-screenshot-double">
+                </div>
+                <p class="video-caption">（图示：淋巴结切片病理图像中的 AI 辅助识别结果。）</p>
+                
+                <h4>项目四：基于计算机视觉的脱发程度检测</h4>
+                <ul>
+                    <li><strong>目标：：</strong> 开发一个 AI 系统，根据头皮图像自动检测和评估脱发程度（例如基于 Hamilton-Norwood 分级标准），实现客观、快速的初级诊断。</li>
+                    <li><strong>技术：：</strong> 应用图像处理技术来标准化输入图像，利用深度学习模型对脱发区域进行分割和分级，为后续的医疗干预提供数据支持。</li>
+                </ul>
+                <div class="app-screenshots-container">
+                    <img src="isen2.png" alt="项目四截图：脱发程度检测" class="app-screenshot-double">
+                </div>
+                <p class="video-caption">（图示：脱发程度自动分级与评估界面。）</p>
+
+                <p>
+                    <span style="font-weight: bold;">其他职责：：</span> 同时负责 H4DC 项目网站设计与开发，实现研究成果可视化展示与数据在线管理，为科研团队提供高效工作平台。
+                </p>
+            </div>
+        </section>
+
+        <section class="section research-activities">
+            <h2>🔬 研究活动 / Research Activities</h2>
+            
+            <div class="research-entry">
+                <h4>人类疟疾 (Malaria) 诊断辅助框架</h4>
+                <p class="time-publication">
+                    2020.04 - 2021.04 (成果发于 **Neural Computing and Applications**)<br>
+                    <span style="font-size: 0.9em; color: #c4c4ff;">论文: Yang, Ziheng, et al. "A generalized deep learning-based framework for assistance to the human malaria diagnosis from microscopic images." Neural Computing and Applications 34.17 (2022): 14223-14238.</span>
+                </p>
+                <ul>
+                    <li>构建了一个基于深度学习的通用诊断辅助框架，用于对人类疟疾显微镜血片图像进行自动分析。</li>
+                    <li>框架能够分割癌症原位并区分四类主要种类，在多个公开和自制数据集上训练，保证模型具有良好的泛化能力。</li>
+                    <li>通过数据增强与多数据集结合，系统显著提升诊断准确性，同时为疾病快速筛查、临床决策和科研数据标注提供可靠支持。</li>
+                    <li style="font-weight: bold; color: #3498db;">[核心技术]：Python, Image processing (OpenCV), TensorFlow/Keras</li>
+                    <li style="font-weight: bold; color: #ff5757;">量化结果：Segmentation: AP > 70%; Classification: Accuracy > 90%</li>
+                </ul>
+                <div class="app-screenshots-container">
+                    <img src="malaria.png" alt="疟疾诊断项目截图" class="app-screenshot-double">
+                </div>
+                <p class="video-caption">（图示：疟疾诊断框架在显微镜图像上的分割和分类结果。）</p>
+            </div>
+
+            <div class="research-entry">
+                <h4>隐孢子虫 (Cryptosporidium) 分析项目</h4>
+                <p class="time-publication">
+                    2021.06 - 2022.06 (成果发于 **International Workshop on Medical Optical Imaging and Virtual Microscopy Image Analysis**)<br>
+                    <span style="font-size: 0.9em; color: #c4c4ff;">论文: Yang, Ziheng, et al. "A coarse-to-fine segmentation methodology based on deep networks for automated analysis of cryptosporidium parasite from fluorescence microscopic images." Cham: Springer Nature Switzerland, 2022.</span>
+                </p>
+                <ul>
+                    <li>负责开发基于深度学习架构的从粗到精的原创图像分割方法，实现对荧光显微镜图像中隐孢子虫的自动识别与分析。</li>
+                    <li>该方法在自制数据集上表现出较高的精度与鲁棒性，为寄生虫的快速检测与研究提供了有效工具。</li>
+                    <li style="font-weight: bold; color: #3498db;">[核心技术]：Python, Image processing (OpenCV), TensorFlow/Keras</li>
+                    <li style="font-weight: bold; color: #ff5757;">量化结果：Segmentation: AP 67% to 73% (5% improvement); Classification: Accuracy > 95%</li>
+                </ul>
+                <div class="app-screenshots-container">
+                    <img src="cryptos.png" alt="隐孢子虫分析项目截图" class="app-screenshot-double">
+                </div>
+                <p class="video-caption">（图示：隐孢子虫分析的深度学习分割和生命周期分类结果。）</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 AI 人工智能专家. All rights reserved.</p>
+    </footer>
+</body>
+</html>
